@@ -1,0 +1,393 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Poppins:wght@300;400;500&display=swap');
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --ciemny: #1C1A16;
+  --ziemia: #3B3529;
+  --ziemia-mid: #6B6356;
+  --krem: #F5F0E8;
+  --krem-mid: #EAE3D6;
+  --zielony: #5A9E5C;
+  --zielony-jasny: #A8D5A9;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--krem);
+  color: var(--ciemny);
+  font-weight: 400;
+  scroll-behavior: smooth;
+}
+
+/* ── NAV ── */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 3rem;
+  background: var(--ciemny);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  font-size: 2.1rem;
+  color: var(--krem);
+  letter-spacing: -0.02em;
+}
+
+.logo span {
+  color: var(--zielony-jasny);
+}
+
+nav ul {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--ziemia-mid);
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: var(--zielony-jasny);
+}
+
+/* ── HERO ── */
+.hero {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 4rem 3rem;
+  background: var(--ciemny);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  bottom: -80px;
+  right: -80px;
+  width: 400px;
+  height: 400px;
+  border-radius: 50%;
+  border: 1px solid rgba(90, 158, 92, 0.15);
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  bottom: -40px;
+  right: -40px;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  border: 1px solid rgba(90, 158, 92, 0.25);
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--zielony);
+  margin-bottom: 2rem;
+}
+
+.hero-tag::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  background: var(--zielony);
+  border-radius: 50%;
+}
+
+.hero h1 {
+  font-family: 'Syne', sans-serif;
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+  font-weight: 800;
+  line-height: 1.0;
+  letter-spacing: -0.03em;
+  color: var(--krem);
+  max-width: 700px;
+  margin-bottom: 2rem;
+}
+
+.hero h1 em {
+  font-style: normal;
+  color: var(--zielony-jasny);
+}
+
+.hero p {
+  font-size: 1.1rem;
+  font-weight: 300;
+  color: var(--ziemia-mid);
+  max-width: 440px;
+  line-height: 1.8;
+  margin-bottom: 3rem;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--zielony);
+  color: var(--krem);
+  padding: 0.9rem 2.2rem;
+  border-radius: 2rem;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  transition: background 0.2s, transform 0.15s;
+  width: fit-content;
+}
+
+.btn:hover {
+  background: var(--zielony-jasny);
+  color: var(--ciemny);
+  transform: translateY(-2px);
+}
+
+/* ── O MNIE ── */
+.o-mnie {
+  padding: 7rem 3rem;
+  background: var(--krem);
+  border-bottom: 1px solid var(--krem-mid);
+}
+
+.o-mnie-srodek {
+  display: flex;
+  gap: 5rem;
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.avatar {
+  font-size: 5rem;
+  min-width: 130px;
+  width: 130px;
+  height: 130px;
+  background: var(--krem-mid);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--zielony-jasny);
+  flex-shrink: 0;
+}
+
+.sekcja-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--zielony);
+  margin-bottom: 0.8rem;
+}
+
+.o-mnie-tekst h2 {
+  font-family: 'Syne', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 1.2rem;
+  color: var(--ciemny);
+}
+
+.o-mnie-tekst p {
+  color: var(--ziemia-mid);
+  line-height: 1.8;
+  margin-bottom: 0.8rem;
+  font-weight: 300;
+}
+
+.umiejetnosci {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-top: 1.8rem;
+}
+
+.umiejetnosci span {
+  background: transparent;
+  color: var(--zielony);
+  border: 1px solid var(--zielony);
+  padding: 0.3rem 1rem;
+  border-radius: 2rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+}
+
+/* ── PROJEKTY ── */
+.projekty {
+  padding: 7rem 3rem;
+  background: var(--krem-mid);
+}
+
+.projekty-header {
+  max-width: 900px;
+  margin: 0 auto 3.5rem;
+}
+
+.projekty h2 {
+  font-family: 'Syne', sans-serif;
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--ciemny);
+  margin-bottom: 0.5rem;
+}
+
+.podtytul {
+  color: var(--ziemia-mid);
+  font-weight: 300;
+}
+
+.karty {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.karta {
+  background: var(--krem);
+  border: 1px solid rgba(90, 158, 92, 0.2);
+  border-radius: 16px;
+  padding: 0;
+  width: 300px;
+  text-align: left;
+  transition: transform 0.25s, border-color 0.25s;
+  overflow: hidden;
+}
+
+.karta:hover {
+  transform: translateY(-6px);
+  border-color: var(--zielony);
+}
+
+.karta-kolor {
+  height: 140px;
+  width: 100%;
+}
+
+.karta-body {
+  padding: 1.5rem;
+}
+
+.karta h3 {
+  font-family: 'Syne', sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: var(--ciemny);
+}
+
+.karta p {
+  color: var(--ziemia-mid);
+  font-size: 0.88rem;
+  line-height: 1.7;
+  margin-bottom: 1.2rem;
+  font-weight: 300;
+}
+
+.tagi {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.tagi span {
+  background: var(--krem-mid);
+  color: var(--ziemia);
+  padding: 0.2rem 0.7rem;
+  border-radius: 2rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* ── FOOTER ── */
+footer {
+  background: var(--ciemny);
+  color: var(--ziemia-mid);
+  text-align: center;
+  padding: 2.5rem;
+  font-size: 0.85rem;
+  line-height: 2;
+}
+
+footer a {
+  color: var(--zielony-jasny);
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: var(--krem);
+}
+
+/* ── KONTAKT ── */
+.kontakt {
+  padding: 7rem 3rem;
+  background: var(--ciemny);
+  text-align: center;
+}
+
+.kontakt-srodek {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.kontakt .sekcja-label {
+  color: var(--zielony);
+}
+
+.kontakt h2 {
+  font-family: 'Syne', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--krem);
+}
+
+.kontakt p {
+  color: var(--ziemia-mid);
+  font-weight: 300;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+
+.kontakt-dane {
+  display: flex;
+  gap: 2rem;
+  margin-top: 1.5rem;
+  color: var(--ziemia-mid);
+  font-size: 0.9rem;
+}
+
